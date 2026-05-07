@@ -1,0 +1,17 @@
+[project]
+name = "python-lighter-demo"
+version = "1.0.0"
+description = "Prove Dynamic's Python SDK is compatible with Lighter chain"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "dynamic-wallet-sdk>=0.6.0",
+    "lighter-sdk>=1.0.8",
+    "python-dotenv>=1.0.0",
+    "httpx>=0.27.0",
+]
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[project.scripts]
+lighter-demo = "main:main"
